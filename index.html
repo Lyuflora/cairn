@@ -1,0 +1,241 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cairn · Gear closet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#20231f;font:14px/1.4 "Segoe UI",Arial,sans-serif;--muted:#626860;--fog:#f5f6f3;--accent:#cc4c26}button,input,textarea,select{color:inherit;font:inherit;border:0;background:none}button{cursor:pointer;font-weight:500;padding:0}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #de7739}button:hover:not(:disabled){color:var(--accent)}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 42px/1.1 Georgia,serif;letter-spacing:-1.6px}h2{font-size:32px;letter-spacing:-1px}h3{font-size:24px;letter-spacing:-.6px}small,.sub{display:block;color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:186px minmax(0,1fr) clamp(365px,32%,480px);max-width:1600px;margin:auto}nav,aside{height:100dvh;position:sticky;top:0;padding:36px 24px;overflow:auto;scrollbar-width:thin}nav{display:flex;flex-direction:column;gap:3px;padding-left:30px;padding-right:10px}#brand{font-size:28px;display:flex;align-items:center;gap:8px;letter-spacing:-1.6px;font-weight:750;margin-bottom:34px}#brand svg{width:34px}nav button{text-align:left;padding:9px 0}nav .active{font-weight:700}nav .active:before{content:"";background:var(--accent);width:6px;height:6px;border-radius:50%;display:inline-block;margin:0 7px 2px -13px}.cats{margin:22px 0 28px;display:grid;gap:0}.cats button{color:var(--muted);padding:6px 0;font-size:13px}.cats button.active{color:var(--accent)}nav .add{margin-top:auto}main{padding:37px 36px 80px 14px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}header{margin-bottom:28px}.search{display:flex;align-items:center;gap:6px;background:var(--fog);padding:10px 14px;border-radius:40px;width:35%;max-width:230px}.search input{width:100%;min-width:0}.search svg{width:18px;flex:none}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 30px}.tile{border-radius:13px;background:var(--fog);position:relative;min-width:0;border:1px solid transparent}.tile.on{border-color:#a4b49e;background:#f1f5ef}.tile .info{display:block;width:100%;text-align:left;padding:10px 13px 15px}.gear{display:block;margin:auto;width:100%;height:100%;filter:drop-shadow(1px 5px 3px #18140820)}.tile .gear{height:clamp(110px,10vw,169px);margin:6px auto 18px;width:97%}.tile small{font-size:12px;margin-bottom:2px}.name{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:600}.toggle,.x{border-radius:50%;height:32px;width:32px;display:grid;place-items:center;background:white;font-size:20px;flex:none}.toggle{position:absolute;right:8px;top:8px;box-shadow:0 1px 4px #00000008}.on .toggle{background:#304837;color:white;font-size:16px}.on .toggle:hover{color:white;background:#3c6348}.x{font-size:17px;background:var(--fog)}aside{border-left:1px solid #eceeea;padding:38px 30px 24px;display:flex;flex-direction:column}.eyebrow{text-transform:uppercase;font-size:11px;font-weight:650;letter-spacing:1.6px;color:var(--muted)}.pill,.primary{border-radius:30px;background:var(--fog);padding:11px 17px;font-weight:600;white-space:nowrap}.primary{background:#20251f;color:white}.primary:hover:not(:disabled){background:#38513c;color:white}.mini{font-size:13px;padding:7px 13px}.stage{height:clamp(155px,24vh,280px);position:relative;margin:16px 0;background:radial-gradient(ellipse,#f3f3ee,white 73%);flex:none}.stage .gear{position:absolute;width:47%;height:78%;left:25%;top:7%;transform:rotate(6deg);filter:drop-shadow(3px 8px 5px #2124102b)}.stage .gear:nth-child(2){left:0;top:5%;width:36%;transform:rotate(-14deg)}.stage .gear:nth-child(3){left:60%;top:5%;width:40%;transform:rotate(14deg)}.stage .gear:nth-child(4){left:6%;top:47%;width:35%;height:54%;transform:rotate(-8deg)}.stage .gear:nth-child(5){left:48%;top:46%;width:46%;height:60%;transform:rotate(7deg)}.listHead{margin:9px 0 4px;font-weight:650}.item{display:flex;align-items:center;gap:10px;min-height:49px;border-bottom:1px solid #efefeb}.item .gear{width:38px;height:38px;margin:0;flex:none}.item .name{font-weight:500;font-size:13px;text-align:left;flex:1}.item .x{background:none;color:#666}.item .x:hover{color:#bd3b18}.actions{position:sticky;bottom:-24px;margin-top:auto;padding:18px 0 22px;background:#fff;display:flex;gap:8px}.actions button{flex:1}.sub{margin-top:7px}.weather{margin-top:15px;display:flex;gap:9px;align-items:center;font-size:13px}.weather svg{width:22px}.note{padding:14px;background:var(--fog);border-radius:10px;margin:14px 0;line-height:1.55}.trip{display:block;text-align:left;width:100%;padding:18px 0;border-bottom:1px solid #ddd}.trip .gear{width:60px;height:67px;margin:0 -7px}.trip .row{justify-content:start}.trip .thumb{display:flex;margin-left:auto}.trip .thumb svg{flex:none}.hidden,#opener,.mob{display:none}dialog{border:0;border-radius:20px;padding:26px;width:min(450px,94vw);max-height:90dvh;color:inherit}dialog::backdrop{background:#20251f66;backdrop-filter:blur(4px)}dialog .row:first-child{margin-bottom:16px}dialog .gear{height:160px;margin-bottom:14px}dialog label{display:block;margin:12px 0;font-size:13px;font-weight:600}dialog input:not([type=checkbox]),dialog textarea,dialog select{display:block;border:1px solid #d9ded6;padding:10px;border-radius:8px;width:100%;margin-top:5px;font-weight:400;background:white}dialog .primary{width:100%;margin-top:16px}textarea{resize:vertical}#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);color:white;background:#222;padding:12px 20px;border-radius:30px;z-index:12}#toast:empty{display:none}pre{font:14px/1.6 inherit;white-space:pre-wrap}.outfitTitle{margin-top:17px;overflow-wrap:anywhere}.faint{font-size:12px;color:var(--muted);margin-top:12px}#back{display:none}.blank{margin:40px 0;color:var(--muted)}.wide{width:100%}
+@media(max-width:1160px){.layout{grid-template-columns:154px minmax(0,1fr) 338px}nav{padding-left:22px}main{padding-right:22px}aside{padding:36px 18px 24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .gear{height:138px}h1{font-size:34px}}
+@media(max-width:920px){.layout{display:block}nav{position:static;height:auto;display:flex;padding:16px 18px 0;gap:18px;flex-direction:row;align-items:center;flex-wrap:wrap;overflow:visible}nav button{font-size:13px}nav .active:before{display:none}nav .active{color:var(--accent)}nav .add{margin-left:auto;font-size:0}nav .add:before{content:'+';font-size:22px}#brand{font-size:22px;margin:0 auto 0 0;gap:3px}#brand svg{width:24px}.cats{display:none}.mob{display:flex;gap:7px;overflow:auto;scrollbar-width:none;margin:16px 0 23px}.mob button{white-space:nowrap;border-radius:30px;background:var(--fog);padding:9px 14px;font-size:13px}.mob .active{background:#20251f;color:white}aside{display:none;position:fixed;inset:0;background:white;z-index:3;padding:20px 24px 24px;border:0}body.open aside{display:flex}body.open{overflow:hidden}#back{display:block}main{padding:22px 17px 100px}#opener{display:flex;position:fixed;bottom:14px;left:5%;width:90%;justify-content:space-between;padding:16px 23px;box-shadow:0 3px 14px #0002;z-index:2}header{margin-bottom:15px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.search{width:41%}.toggle{width:37px;height:37px}.trip .thumb .gear:nth-child(3){display:none}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tile .gear{height:115px;margin-top:19px}.tile .info{padding:8px 10px 12px}.name{font-size:13px}h1{font-size:31px}.trip .thumb .gear:nth-child(2){display:none}.trip .row{gap:5px}nav{gap:12px}.search{padding:9px}.trip h3{font-size:22px}}
+@media(max-width:375px){#brand{font-size:0}nav{gap:10px}h1{font-size:27px}.trip .thumb{display:none}}
+.more{display:none}.browse{color:#465944;font-size:13px;font-weight:600;padding:5px 0}.overflow{display:none}.stage .gear:only-child{width:60%;left:20%;height:90%}#opener span:first-child{overflow:hidden;text-overflow:ellipsis}#opener span:last-child{flex:none}.item .mini{padding:7px 10px}.trip{overflow-wrap:anywhere}.note{overflow-wrap:anywhere}#modal h3{overflow-wrap:anywhere}.tile small{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+@media(max-width:1160px) and (min-width:921px),(max-width:600px){.peek .tile:nth-child(3){display:none}}
+.bag{display:inline-flex;gap:6px;align-items:center;padding:6px 10px;font-size:12px;font-weight:600;border-radius:18px;white-space:nowrap}.bag svg{width:17px;height:17px}.tag0{background:#ecf4e9;color:#355b35}.tag1{background:#edf1f6;color:#394f66}.tag2{background:#f8efe6;color:#874422}.conditions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 4px}.conditions .weather{margin:0;font-size:12px;gap:5px}.conditions .weather svg{width:18px}.conditions button:hover .bag{box-shadow:0 0 0 1px currentColor}.trip .bag{margin-top:7px}.bagChoice{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0;border-top:1px solid #eee}.bagChoice .bag{font-size:14px}.bagChoice .bag svg{width:22px;height:22px}#toast{pointer-events:none}@media(max-width:920px){#toast{bottom:86px;width:max-content;max-width:90vw}}
+.backup{display:flex;align-items:center;gap:8px}.backup svg{width:17px}.backup span{white-space:nowrap}#modal .wide{margin-top:8px}@media(max-width:920px){.backup span{display:none}nav{gap:10px}nav .add{margin:0}}@media(max-width:410px){nav{gap:9px;padding-left:13px;padding-right:13px}nav button{font-size:12px}#brand svg{width:20px}}@media(max-width:355px){nav{gap:7px}#brand{margin-right:0}}
+.demoNote{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#646963;padding:5px 10px;background:#f5f6f3;border-radius:9px;margin:-8px 0 18px}</style>
+<div class="layout"><nav id="nav"></nav><main><header class="row"><h1 id="title">Gear closet</h1><label id="search" class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><input type="search" aria-label="Search" id="q" placeholder="Find gear"></label></header><div id="filters"></div><div id="content"></div></main><aside id="panel" aria-label="Outfit"></aside></div>
+<button id="opener" class="primary" data-action="open"></button><dialog id="modal"></dialog><div id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id)
+const safe=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const initial="anchor|Layers||Fleece hoodie|hood|384650|Mine|Sample|\nshell|Layers||Rain shell|hood|427e63|Mine|Sample|\nsnow|Layers||Insulated shell|snow|e3dfd5|Mine|Sample|\ndown|Layers||Down jacket|puff|c67146|Mine|Sample|\nmerrell|Footwear||Trail shoes|shoe|888675|Mine|Sample|\noboz|Footwear||Winter boots|boot|80533a|Mine|Sample|\nadidas|Footwear||Hiking shoes|boot|535960|Mine|Sample|\nmaya|Packs||Daypack|pack|c54330|Mine|Sample|\ndry|Packs||Dry sack|bag|4e88af|Mine|Sample|\nflash|Packs||Summit pack|pack|d19932|Mine|Sample|\nsilk|Base layers||Sun hoodie|hood|91aec1|Mine|Sample|\nactive|Base layers||Long sleeve|shirt|a4715e|Mine|Sample|\nrain|Bottoms||Rain pants|pants|3e4648|Mine|Sample|\nslope|Bottoms||Snow pants|pants|646849|Mine|Sample|\nthin|Socks||Light socks|sock|8d9ea1|Mine|Sample|\ncrew|Socks||Hiking socks|sock|696566|Mine|Sample|\nhat|Accessories||Beanie|hat|be633c|Mine|Sample|\nglove|Accessories||Insulated gloves|glove|48474c|Mine|Sample|\npole|Trail & camp||Trekking poles|pole|53776e|Mine|Sample|\nlamp|Trail & camp||Headlamp|lamp|e69530|Mine|Sample|\ncamera|Camera||Camera|camera|44484a|Mine|Sample|\nrash|Water||Swim shirt|shirt|718a96|Mine|Sample|\nlight|Layers||Windbreaker|hood|8b6d88|Review|Sample|Check before packing.".split('\n').map(r=>{let [id,cat,brand,name,art,hex,status,source,note]=r.split('|');return {id,cat,brand,name,art,hex,status,source,note}})
+let seq=0
+function art(item) {
+const t=item.art, color='#'+item.hex, id='a'+seq++, f='url(#'+id+')'
+let s=''
+const path=(d,fill=f,stroke='none',w=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round"/>'
+const ink='#181e22',shade='#0002',light='#fff5',line=(d,c=shade,w=1)=>path(d,'none',c,w)
+const pair=a=>a+'<g transform="translate(160 0) scale(-1 1)">'+a+'</g>'
+if(['hood','shirt','puff','snow'].includes(t)){
+const hood=t==='hood'||t==='snow'
+s+=hood?path('M54 40Q48 6 79 5Q110 6 106 40Z')+path('M57 34Q60 12 80 12Q100 12 103 34L80 51Z',shade):path('M62 25V13Q80 17 98 13V25Z')
+s+=pair(path('M61 24L37 34Q32 38 27 53L10 112L27 119L48 70L50 62L49 28Z')+path('M11 108L29 114L26 122L9 116Z')+line('M13 107L29 113M36 42L43 50M26 77L35 76M23 85L31 82')+path('M45 47L27 116L49 72Z',shade))
+s+=path('M39 34L60 24Q80 41 100 24L121 34Q109 70 116 125Q82 132 44 125Q51 71 39 34Z')
+s+=pair(path('M45 58L48 88L45 118L57 116L52 110L58 107L49 103L51 78Z',shade)+line('M42 36Q58 56 48 74M46 118L74 121')+line('M61 83L55 105',ink+'80',2)+line('M59 83L53 105',light))
+if(t==='puff'||t==='snow')for(let i=51;i<120;i+=15)s+=line('M48 '+i+'q31 4 64 0',shade,1.5)
+if(t!=='shirt')s+=line('M80 40V128',ink+'aa',2.4)+line('M82 41V127',light)+path('M78 42L81 42L80 51L78 51Z',ink)
+s+=hood?path('M53 21L80 35L107 21L103 38L80 48L57 38Z')+line('M54 21L80 35L106 21M80 35V48',shade,1.5):path('M63 17Q80 27 97 17Q80 43 63 17',shade)
+s+=path('M94 54h11v5H94Z',ink+'99')+line('M96 56H103',light)
+}else if(t==='shoe'||t==='boot'){
+let b=t==='boot'
+s+=path(b?'M21 96L16 35Q18 22 30 27L56 37L68 30L86 62Q101 80 137 87Q150 91 147 104L21 111Z':'M15 98L17 55Q21 45 27 51Q42 64 55 59L69 46L93 68Q107 79 139 85Q147 87 149 101L20 109Z')
+s+=path(b?'M16 38L18 26L56 35L52 47Z':'M16 58Q34 70 54 65L69 47L54 57Q32 59 24 48L16 49Z',ink+'aa')+path('M15 69L47 80L58 99L13 98Z',shade)+path('M113 97L128 84Q146 83 150 98Z',ink+'bb')+line('M19 69L47 73L64 92L82 80L103 93',light,3)+line('M21 75L46 86L48 94M61 91L68 78L83 95',shade,3)+path('M10 92Q47 91 68 96Q116 104 150 95L152 103Q133 118 77 112L51 108L13 111Z','#dbd7c9')+path('M12 105L46 104Q109 117 152 101L151 109L142 111L139 115L130 114L124 118L112 117L107 120L97 117L91 119L78 116L75 113L53 112L49 116L38 114L33 117L17 115Z',ink)
+for(let i=b?-2:0;i<5;i++)s+=line('M'+(53+i*8)+' '+(62+i*6)+'l17 -9',ink+'9c',4)+line('M'+(54+i*8)+' '+(61+i*6)+'l15 -8','#ecb780',1.8)
+}else if(t==='pack'||t==='bag'){
+s+=line('M67 15Q80 -1 93 15',ink,5)+pair(path('M41 47Q25 25 36 20L62 18L59 29L42 34L52 53ZM47 97L18 111L24 122L47 115Z',ink)+line('M43 41Q19 104 47 129',ink,4))
+s+=path('M35 53Q35 14 67 12H93Q125 14 125 53L121 114Q115 133 80 130Q45 133 39 114Z')
+s+=pair(path('M35 65L50 74L54 114L38 110Z',ink+'99')+line('M36 63L51 72M37 103L54 108',ink,3)+line('M49 69Q40 24 63 23',shade,2)+line('M41 49L62 57',ink,3)+path('M46 47l8 3l-2 7l-8 -3Z',ink))
+s+=path('M52 62Q80 74 108 62L111 113Q81 132 49 113Z',shade)+line('M52 63Q80 75 108 63M80 74V108',light,1.6)+line('M58 32Q79 28 102 32',ink+'aa',2)+path('M73 47L80 38L88 47L81 44Z','#fff9')
+}else if(t==='pants'){
+s+=path('M46 12H114L122 125L91 127L80 52L69 127L38 125Z')+path('M46 10H114V22H46Z',shade)+pair(line('M46 42L60 25M43 68H66M43 72H65M40 118H68',light)+path('M80 26L76 50L64 125L69 126L80 52Z',shade))
+}else if(t==='sock'){
+s+=path('M50 13H95L91 75L133 99Q143 116 128 122Q118 128 103 122L48 99Q35 94 42 77Z')+path('M43 74Q75 74 60 104Q35 99 43 74M117 94Q106 108 110 125Q138 131 137 107Z',shade)+line('M50 24L94 24M50 31H94M80 73L85 84',light,3)
+}else if(t==='hat'){
+s+=path('M28 99Q25 23 80 21Q135 23 132 99Z')+path('M25 84Q80 89 135 84V112Q80 120 25 112Z')+line('M25 84Q80 89 135 84M80 23V85',shade,2)
+for(let i=29;i<134;i+=4)s+=line('M'+i+' 89v22',shade)
+}else if(t==='glove'){
+s+=path('M53 124L53 96L29 57Q26 43 39 48L54 62L48 22Q52 12 61 19L67 49L66 12Q73 3 80 13L82 48L85 15Q93 7 99 19L98 49L105 26Q119 20 118 36L111 83L101 99L103 124Z')+line('M53 97H104',ink,7)
+}else if(t==='pole'){
+s+=pair(line('M49 15L108 129',ink,3)+line('M47 10L63 42',color,10)+line('M92 120L107 112',ink,4))
+}else if(t==='camera'||t==='lamp'||t==='lens'){
+s+=path(t==='lens'?'M50 23H110V116H50Z':'M17 47H47L55 34H93L101 47H143V108H17Z')
+if(t==='lens')for(let y=27;y<114;y+=5)s+=line('M50 '+y+'h60',shade,3)
+else s+='<circle cx="76" cy="77" r="35" fill="#222" stroke="#777" stroke-width="3"/><circle cx="76" cy="77" r="23" fill="#18222b" stroke="#444" stroke-width="4"/><circle cx="67" cy="68" r="7" fill="#fff5"/>'
+}
+return '<svg class="gear" aria-hidden="true" viewBox="0 0 160 140"><defs><linearGradient id="'+id+'"><stop stop-color="'+color+'"/><stop offset=".21" stop-color="#fff" stop-opacity=".22"/><stop offset=".38" stop-color="'+color+'"/><stop offset=".82" stop-color="#000" stop-opacity=".16"/><stop offset="1" stop-color="'+color+'"/></linearGradient></defs><g>'+s.replaceAll('fill="'+f+'"','fill="'+color+'"').replaceAll('stroke="none"','stroke="#141a201a"')+s.replaceAll('fill="'+f+'"','fill="'+f+'" opacity=".67"')+'</g></svg>'
+}
+const templates=[
+ ['Lake loop','4–10°C · Showers','Lakeside hike','snow rain merrell thin','maya crew',1],
+ ['Snowy ridge','−4 to 2°C · Snow','Winter hike','anchor snow slope crew oboz glove hat','maya pole lamp',2],
+ ['Canyon walk','16–21°C · Sunny','Short walk','silk merrell thin','maya',0]
+].map(([name,weather,activity,w,p,bag],i)=>({name,date:'',weather,activity,w:w.split(' '),p:p.split(' '),note:'',status:'Plan',weatherType:'Forecast',comfort:'',id:'demo'+i,bag}))
+const key='cairn-web-1',clone=x=>JSON.parse(JSON.stringify(x))
+let db
+try{db=JSON.parse(localStorage.getItem(key))}catch{}
+db??={items:initial,trips:templates,draft:clone(templates[0])}
+let {items,trips,draft:d}=db,tab='Gear',cat='All',timer
+const find=id=>items.find(x=>x.id===id),full=x=>[x.brand,x.name].filter(Boolean).join(' '),ids=()=>[...d.w,...d.p],cats=[...new Set(initial.map(x=>x.cat))]
+const btn=(a,label,v='',cls='',aria='')=>'<button type="button" data-action="'+a+'" data-id="'+safe(v)+'" class="'+cls+'" '+(aria?'aria-label="'+safe(aria)+'" title="'+safe(aria)+'"':'')+'>'+label+'</button>'
+function toast(s){$('toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',3500)}
+function persist(){db.draft=d;try{localStorage.setItem(key,JSON.stringify(db));return true}catch{toast('Storage unavailable. Changes last for this session only.');return false}}
+function nav(){
+const filter=['All',...cats].map(c=>btn('cat',safe(c),' '+c,c===cat?'active':'')).join('')
+$('nav').innerHTML='<div id="brand"><svg viewBox="0 0 40 36" fill="#d45628"><path d="M0 31L14 6H20L6 31ZM10 31L25 3L40 31H33L25 15L16 31ZM21 31L25 23L29 31Z"/></svg>Cairn</div>'+['Gear','Outfits','Review'].map(t=>btn('tab',t+(t==='Review'?' ('+items.filter(x=>x.status==='Review').length+')':''),t,tab===t?'active':'')).join('')+'<div class="cats">'+(tab==='Gear'?filter:'')+'</div>'+btn('add','＋ Add gear','','add','Add gear')+btn('data','<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 15v4q0 2 2 2h14q2 0 2-2v-4M8 15V3M4 7l4-4 4 4m4-4v12m-4-4 4 4 4-4"/></svg><span>My data</span>','','backup','My data · Import or export')
+$('filters').innerHTML=tab==='Gear'?'<div class="mob">'+filter+'</div>':'';const active=document.querySelector(".mob .active");if(active)active.parentElement.scrollLeft=active.offsetLeft-32
+if(items.some(i=>i.source==='Sample'))$('filters').insertAdjacentHTML('beforeend','<div class="demoNote">Sample closet '+btn('data','Import my data →','','browse')+'</div>')
+$('title').textContent=tab==='Gear'?'Gear closet':tab
+$('q').placeholder=tab==='Outfits'?'Find a trip':'Find gear'
+}
+const luggage=[
+ ['Light','Daypack','M8 6V5a4 4 0 0 1 8 0v1 M5 20v-9a7 6 0 0 1 14 0v9q0 2-2 2H7q-2 0-2-2ZM8 21v-5q0-2 2-2h4q2 0 2 2v5M10 9h4'],
+ ['Medium','Carry-on','M9 8V2h6v6 M6 10q0-2 2-2h8q2 0 2 2v8q0 2-2 2H8q-2 0-2-2ZM8 20v2m8-2v2M10 11v6m4-6v6'],
+ ['Heavy','Checked bag','M9 5V2h6v3 M3 8q0-3 3-3h12q3 0 3 3v9q0 3-3 3H6q-3 0-3-3ZM6 20v2m12-2v2M8 8v9m4-9v9m4-9v9']
+]
+function backupMenu(){
+ dialog('My data','<p>Changes stay in this browser. Save a backup to move your closet and trips to another device.</p>'+btn('export','Download backup','','primary')+'<input id="backupFile" type="file" accept="application/json,.json" hidden>'+btn('choose','Import backup','','pill wide')+'<p id="fileError" role="alert"></p>')
+}
+function downloadBackup(){
+ const link=document.createElement('a')
+ const url=URL.createObjectURL(new Blob([JSON.stringify({...db,draft:d})],{type:'application/json'}))
+ link.href=url;link.download='cairn-'+new Date().toISOString().slice(0,10)+'.json'
+ link.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+function validBackup(data){
+ const string=v=>typeof v==='string',validId=id=>string(id)&&/^[a-zA-Z0-9_-]{1,90}$/.test(id)
+ if(!Array.isArray(data?.items)||!Array.isArray(data.trips)||!data.draft)return false
+ const itemIds=new Set(data.items.map(x=>x.id))
+ const itemOK=x=>validId(x.id)&&string(x.name)&&string(x.brand)&&cats.includes(x.cat)&&string(x.hex)&&/^[0-9a-f]{6}$/i.test(x.hex)&&string(x.art)&&string(x.status)
+ const tripOK=t=>string(t.name)&&(!t.id||validId(t.id))&&[t.w,t.p].every(arr=>Array.isArray(arr)&&arr.every(id=>itemIds.has(id)))
+ return data.items.length===itemIds.size&&data.items.every(itemOK)&&data.trips.every(tripOK)&&tripOK(data.draft)
+}
+let pendingBackup
+document.addEventListener('change',async e=>{
+ if(e.target.id!=='backupFile'||!e.target.files.length)return
+ try{
+  const f=e.target.files[0]
+  if(f.size>4000000)throw Error()
+  const incoming=JSON.parse(await f.text())
+  if(!validBackup(incoming))throw Error()
+  if(!e.target.isConnected||!$('modal').open)return
+  pendingBackup=incoming
+  dialog('Replace local data?','<p>Import '+incoming.items.length+' items and '+incoming.trips.length+' outfits? This replaces your closet, saved outfits and draft in this browser.</p>'+btn('import','Replace and import','','primary')+btn('close','Cancel','','pill wide'))
+ }catch{if($('fileError'))$('fileError').textContent='Choose a valid Cairn backup under 4 MB.'}
+})
+function restoreBackup(){
+ if(!pendingBackup)return
+ try{localStorage.setItem(key,JSON.stringify(pendingBackup))}catch{dialog('Import failed','<p>Browser storage is full or unavailable. Your current closet is unchanged.</p>');return}
+ db=pendingBackup;items=db.items;trips=db.trips;d=db.draft;pendingBackup=null
+ $('modal').close();reset('Gear');toast('Imported to this browser')
+}
+function bagLevel(t){
+ if(Number.isInteger(t.bag)&&luggage[t.bag])return t.bag
+ const all=t.w.concat(t.p)
+ const space=all.reduce((v,id)=>v+(['oboz','slope','snow','arctic','sleep'].includes(id)?3:['Footwear','Layers'].includes(find(id)?.cat)?2:['Socks','Accessories'].includes(find(id)?.cat) ? 0.4 : 1),0)
+ return space>=13?2:space>5?1:0
+}
+function bagIcon(level){
+ const [weight,type,path]=luggage[level]
+ return '<span class="bag tag'+level+'" title="'+weight+' · '+type+'"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="'+path+'"/></svg>'+type+'</span>'
+}
+function bagMenu(){
+ dialog('Luggage',luggage.map(([weight,type],i)=>btn('rate',bagIcon(i)+'<span>'+weight+(bagLevel(d)===i?' ✓':'')+'</span>',i,'bagChoice')).join(''))
+}
+
+function gallery(){
+let q=$('q').value.trim().toLowerCase()
+if(tab==='Outfits'){
+$('content').innerHTML=trips.filter(t=>[t.name,t.weather,t.activity,t.comfort,t.status,t.note,...luggage[bagLevel(t)],...t.w.concat(t.p).map(i=>full(find(i)))].join(' ').toLowerCase().includes(q)).map(t=>btn('trip','<div class="row"><div><small>'+safe([t.date,t.status].filter(Boolean).join(' · '))+'</small><h3>'+safe(t.name)+'</h3><span class="sub">'+safe([t.weatherType+' '+t.weather,t.comfort].filter(Boolean).join(' · '))+'</span>'+bagIcon(bagLevel(t))+'</div><div class="thumb">'+t.w.concat(t.p).slice(0,3).map(id=>art(find(id))).join('')+'</div></div>',t.id,'trip')).join('')||'<p>No matching trips.</p>';return}
+let list=items.filter(x=>(tab==='Review'?x.status==='Review':!['Review','Archived'].includes(x.status))&&(cat==='All'||cat===x.cat)&&[full(x),x.cat,x.note].join(' ').toLowerCase().includes(q))
+$('content').innerHTML=(tab==='Review'?'<p class="note">Check these before adding them to your closet. Open an item to keep or dismiss it.</p>':'')+ (cats.map(c=>{
+const a=list.filter(x=>x.cat===c)
+const peek=tab==='Gear'&&cat==='All'&&!q&&a.length>2
+return a.length?'<div class="row"><h3>'+safe(c)+'</h3>'+(peek?btn('cat','View all '+a.length+' →',c,'browse'):'<small>'+a.length+(a.length===1?' item':' items')+'</small>')+'</div><div class="grid '+(peek?'peek':'')+'">'+(peek?a.slice(0,3):a).map(x=>{
+let on=ids().includes(x.id)
+return '<div class="tile '+(on?'on':'')+'">'+btn('info',art(x)+'<small>'+safe(x.brand||x.cat)+'</small><span class="name">'+safe(x.name)+'</span>',x.id,'info',full(x))+(tab==='Review'?'':btn('toggle',on?'✓':'+',x.id,'toggle',(on?'Remove ':'Add ')+full(x)))+'</div>'}).join('')+'</div>':''}).join('')||'<p class="blank">'+(q?'No matches. Try another name.':tab==='Review'?'All caught up.':'No items in this category.')+'</p>')
+}
+function panel(){
+const all=ids(),n=all.length,lead=[...new Set([...all.filter(i=>['snow','anchor','shell','arc'].includes(i)),...all])].slice(0,5)
+if(all.includes('maya')&&all.includes('snow')&&all.includes('merrell'))lead.splice(0,5,...['snow','rain','maya','thin','merrell'].filter(i=>all.includes(i)))
+$('opener').innerHTML='<span>'+safe(d.name||'New outfit')+'</span><span>'+n+' items ↑</span>'
+$('panel').innerHTML='<div class="row"><button id="back" data-action="back" aria-label="Back to gear">←</button><span class="eyebrow">'+(d.id?.startsWith('demo')?'Sample · Plan':d.id?'Saved · '+safe(d.status):'Draft')+'</span>'+btn('new','＋ New','','pill mini')+'</div><div class="row outfitTitle"><h2>'+safe(d.name||'New outfit')+'</h2>'+btn('save','Edit','','pill mini')+'</div><p class="sub">'+safe([d.date,d.activity].filter(Boolean).join(' · '))+'</p>'+
+'<div class="conditions">'+(d.weather?'<div class="weather">'+(/shower|rain/i.test(d.weather)?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 16a4 4 0 0 1 0-8 6 6 0 0 1 11.5 1 3.5 3.5 0 0 1 0 7Z"/><path d="M7 19l-1 2m6-2-1 2m6-2-1 2"/></svg>':'')+safe(d.weather)+' · '+safe(d.weatherType)+'</div>':'')+
+(n?btn('bag',bagIcon(bagLevel(d)),'','','Change luggage · '+luggage[bagLevel(d)].join(' · ')):'')+'</div>'+
+(n?'<div class="stage">'+lead.map(i=>art(find(i))).join('')+'</div>':'<p class="blank">Tap + on a gear card to start.</p>')+
+['w','p'].map(k=>'<div class="row listHead"><span>'+(k==='w'?'Wear':'Pack')+' · '+d[k].length+'</span></div>'+d[k].map(i=>{let x=find(i);return '<div class="item">'+art(x)+btn('info',safe(x.name),i,'name',full(x))+btn('move',k==='w'?'Pack ↓':'Wear ↑',i,'mini pill','Move '+full(x)+' to '+(k==='w'?'Pack':'Wear'))+btn('toggle','×',i,'x','Remove '+full(x)+' from outfit')+'</div>'}).join('')).join('')+
+(d.comfort||d.note?'<p class="note">'+safe([d.comfort,d.note].filter(Boolean).join(' · '))+'</p>':'')+
+'<div class="actions">'+btn('share','Share list','','pill')+btn('save','Save outfit','','primary')+'</div>'
+$('panel').querySelectorAll('.actions button').forEach(b=>b.disabled=!n)
+}
+function draw(){nav();gallery();panel()}
+function reset(t){tab=t;cat='All';$('q').value='';draw();window.scrollTo(0,0)}
+function dialog(title,html){$('modal').innerHTML='<div class="row"><h3>'+safe(title)+'</h3>'+btn('close','×','','x','Close')+'</div>'+html;if(!$('modal').open)$('modal').showModal()}
+function info(id){
+let x=find(id),refs=trips.filter(t=>t.w.includes(id)||t.p.includes(id))
+dialog(x.name,art(x)+'<p>'+safe(x.brand)+' · '+safe(x.cat)+'</p><p class="note">'+safe(x.note||'No fit notes yet.')+'</p><small>'+safe(({Direct:'Mentioned by you',Listed:'From an earlier inventory summary',Review:'Ownership unclear',Mine:'In your closet'})[x.status])+' · '+safe(x.source)+'</small>'+refs.map(t=>btn('trip',safe(t.name+' · '+t.status)+'<small>'+safe(t.weather+' · '+t.weatherType)+'</small>',t.id,'trip')).join('')+(x.status==='Review'?btn('keep','I own this',id,'primary')+btn('dismiss','Dismiss from review',id,'pill wide'):btn('toggle',ids().includes(id)?'Remove from outfit':'Add to outfit',id,'primary')))
+}
+const field=(label,id,val='',required=false,type='text')=>'<label>'+label+'<input name="'+id+'" value="'+safe(val)+'" type="'+type+'" '+(required?'required':'')+' maxlength="90"></label>'
+const select=(label,id,opts,v)=>'<label>'+label+'<select name="'+id+'">'+opts.map(o=>'<option '+(v===o?'selected':'')+'>'+safe(o)+'</option>').join('')+'</select></label>'
+function saveForm(){
+dialog('Save outfit','<form id="saveform">'+field('Trip or outfit','name',d.name,true)+field('Date','date',d.date,false,'date')+field('Activity','activity',d.activity)+select('Outfit record','status',['Plan','Actually worn'],d.status)+field('Weather and temperature','weather',d.weather)+select('Weather source','weatherType',['Forecast','Observed','Unknown'],d.weatherType)+select('How did it feel?','comfort',['','Cold','Comfortable','Hot','Mixed'],d.comfort)+'<label>Private notes<textarea name="note" rows="3">'+safe(d.note)+'</textarea></label><small>Saving creates a new copy. Earlier outfits stay intact.</small><button class="primary">Save a copy</button></form>')
+}
+function share(){
+dialog('Share list','<p class="sub">Only the text below will be shared.</p><label><input type="checkbox" id="include"> Include weather and source</label><textarea aria-label="List preview" rows="10" id="preview" readonly></textarea><div role="status" id="result"></div>'+btn('copy','Copy list','','primary')+(navigator.share?btn('system','Share…','','pill wide'):''))
+$('include').onchange=()=>{$('preview').value=['Outdoor gear · '+d.status,...($('include').checked&&d.weather?[d.weatherType+' · '+d.weather]:[]),...['w','p'].flatMap(k=>d[k].length?['',k==='w'?'WEAR':'PACK',...d[k].map(i=>'☐ '+full(find(i)))]:[])].join('\n');$('result').textContent=''};$('include').onchange()
+}
+function switchDraft(next){
+if(!d.id && ids().length){dialog('Replace unsaved draft?', '<p>Opening another outfit will discard the current draft.</p>'+btn('replace','Discard draft and continue',next.id||'','primary')+btn('close','Cancel','','pill wide'));return}
+loadDraft(next)
+}
+function loadDraft(next){
+$('modal').close();d=clone(next);persist();gallery();panel();$('panel').scrollTop=0;if(innerWidth<=920&&next.id)document.body.classList.add('open');else document.body.classList.remove('open')
+}
+const empty=()=>({name:'',date:'',status:'Plan',weather:'',weatherType:'Unknown',activity:'',comfort:'',note:'',w:[],p:[]})
+document.addEventListener('click',async e=>{
+const b=e.target.closest('button[data-action]');if(!b)return
+const {action:a,id}=b.dataset,x=find(id)
+if(a==='data')backupMenu()
+if(a==='export')downloadBackup()
+if(a==='choose')$('backupFile').click()
+if(a==='import')restoreBackup()
+if(a==='bag')bagMenu()
+if(a==='rate'){
+ const level=Number(id);d.bag=level
+ const trip=trips.find(t=>t.id===d.id);if(trip)trip.bag=level
+ $('modal').close();persist();gallery();panel()
+}
+if(a==='tab')reset(id)
+if(a==='cat'){cat=id.trim();$('q').value='';draw();window.scrollTo(0,0)}
+if(a==='open'){document.body.classList.add('open');$('panel').scrollTop=0}
+if(a==='back')document.body.classList.remove('open')
+if(a==='close')$('modal').close()
+if(a==='info')info(id)
+if(a==='trip')switchDraft(trips.find(t=>t.id===id))
+if(a==='new')switchDraft(empty())
+if(a==='replace')loadDraft(trips.find(t=>t.id===id)||empty())
+if(a==='toggle'||a==='move'){
+const current=d.w.includes(id)?'w':d.p.includes(id)?'p':''
+if(current)d[current]=d[current].filter(i=>i!==id)
+if(!current||a==='move')d[current?current==='w'?'p':'w':['Packs','Trail & camp','Camera'].includes(x.cat)?'p':'w'].push(id)
+if(d.id){d.bag=bagLevel(d);d.id='';d.status='Plan';d.comfort=''}
+$('modal').close();persist();gallery();panel()
+}
+if(a==='keep'||a==='dismiss'){x.status=a==='keep'?'Mine':'Archived';$('modal').close();if(persist())toast(a==='keep'?'Added to closet':'Dismissed');draw()}
+if(a==='add')dialog('Add gear','<form id="gearform">'+field('Item name','name','',true)+field('Brand','brand')+select('Category','cat',cats,cat)+field('Private fit notes','note')+'<button class="primary">Add to closet</button></form>')
+if(a==='save')saveForm()
+if(a==='share')share()
+if(a==='copy'){try{await navigator.clipboard.writeText($('preview').value);$('result').textContent='Copied'}catch{$('preview').select();$('result').textContent='Select Copy on your device.'}}
+if(a==='system'){try{await navigator.share({text:$('preview').value})}catch(err){if(err.name!=='AbortError')$('result').textContent='Use Copy list instead.'}}
+})
+document.addEventListener('submit',e=>{
+e.preventDefault()
+const data=Object.fromEntries(new FormData(e.target));data.name=data.name.trim()
+if(!data.name){e.target.elements.name.value='';e.target.reportValidity();return}
+$('modal').close()
+if(e.target.id==='saveform'){
+d={...d,...data,bag:bagLevel(d),id:'trip'+Date.now()};if(d.status==='Plan')d.comfort=''
+trips.unshift(clone(d));draw();if(persist())toast('Saved to Outfits on this device')
+}else{
+items.unshift({...data,id:'item'+Date.now(),source:'Added locally',status:'Mine',hex:'618178',art:['hood','shoe','pack','shirt','pants','sock','hat','bag','camera','shirt'][cats.indexOf(data.cat)]})
+reset('Gear');cat=data.cat;draw();if(persist())toast('Added to closet')
+}
+})
+$('q').oninput=gallery
+draw()
+</script></html>

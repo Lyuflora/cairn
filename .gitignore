@@ -1,0 +1,8 @@
+*.json
+*.csv
+*.webp
+*.png
+*.jpg
+.env*
+.DS_Store
+Thumbs.db
